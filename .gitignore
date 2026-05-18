@@ -1,0 +1,8 @@
+raw/
+cleaned/
+pythonProject/
+.DS_Store
+.idea/
+*.xlsx
+*.csv
+.venv/
